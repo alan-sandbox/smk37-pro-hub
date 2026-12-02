@@ -1,0 +1,881 @@
+{
+  "hubVersion": "2.0.0",
+  "deviceModel": "SMK-37 Pro",
+  "generatedAt": "2026-12-02",
+  "categories": [
+    {
+      "id": "todos",
+      "label": "Todos"
+    },
+    {
+      "id": "favoritos",
+      "label": "★ Favoritos"
+    },
+    {
+      "id": "acusticos",
+      "label": "Pianos, Órgãos & Acústicos"
+    },
+    {
+      "id": "estudo",
+      "label": "Acordes, Banda & Estudo"
+    },
+    {
+      "id": "synths",
+      "label": "Synths Clássicos & Modular"
+    },
+    {
+      "id": "groovebox",
+      "label": "Grooveboxes, Ritmos & Vídeo"
+    },
+    {
+      "id": "ambiente",
+      "label": "Ambiente & Drones"
+    },
+    {
+      "id": "fabrica",
+      "label": "Fábrica / Áudio PC"
+    }
+  ],
+  "firmwares": [
+    {
+      "id": "erik37",
+      "file": "firmwares/erik37-1.3.fwsc",
+      "name": "Erik37",
+      "subtitle": "Piano de Cauda Acústico (Salamander Grand)",
+      "category": "acusticos",
+      "badge": "Piano Acústico · Sala Jazz",
+      "accent": "#fbbf24",
+      "version": "1.3",
+      "author": "genkigenki",
+      "license": "GPL-3.0",
+      "keywords": "piano acustico cauda salamander jazz classico concert studio vintage pedal sustain metronomo",
+      "summary": "Um piano de cauda acústico sampleado (Salamander Grand) rodando sozinho direto no SMK-37 Pro! Camadas de dinâmica, ruído dos abafadores, ressonância simpática das cordas, 4 salas (incluindo sala JAZZ), camada de pad opcional e metrônomo.",
+      "highlights": [
+        "Pads 1–4 trocam a sala: CONCERT, STUDIO, VINTAGE e JAZZ; Pads 5–16 salvam 12 presets seus",
+        "Camada de Pad suave por baixo do piano (página PAD LAYER) e 3 pedais (Sustain, Sostenuto, Una Corda)",
+        "SEQ PLAY liga o metrônomo interno; funciona também como controlador USB-MIDI"
+      ],
+      "controls": "K5 = Volume. < / > troca páginas (Play, Tone & Touch, Room, Pad Layer, Pedals). SEQ REC alterna sustain, CHORD = sostenuto, SCALE = una corda. BT salva ajustes.",
+      "links": [
+        {
+          "label": "Guia & Vídeo",
+          "url": "https://github.com/genkigenki/erik37"
+        }
+      ],
+      "product": "SMK-37 Pro_480103",
+      "bytes": 651224,
+      "sha256": "a39557d3443086b6efc880bd2e8259bd53a4193c16e4089204b6cf21dd789656",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "frodhes",
+      "file": "firmwares/frodhes-0.9.16-smk37-pro.fwsc",
+      "name": "FRODHES",
+      "subtitle": "Pianos Elétricos (Rhodes / Wurli), Vibrafone & Marimba",
+      "category": "acusticos",
+      "badge": "Jazz · Modelagem Física",
+      "accent": "#f59e0b",
+      "version": "0.9.16",
+      "author": "Leonardo Mirabal",
+      "license": "GPL-3.0",
+      "portHint": "frodhes",
+      "keywords": "piano eletrico rhodes wurlitzer wurli vibrafone vibes marimba jazz modelagem fisica tremolo phaser",
+      "summary": "7 instrumentos de jazz por modelagem física real (sem samples): 5 pianos elétricos (Stage 77, Suitcase, Early Felt, Bell Dyno, Wurlitzer), Vibrafone com motor e Marimba. Tocar suave soa quente; tocar forte 'late' como um Rhodes real.",
+      "highlights": [
+        "5 Rhodes/Wurlitzer + Vibrafone + Marimba, 23 presets de fábrica + 16 slots seus",
+        "Efeitos completos: tremolo/pan/wah, phaser, chorus, 5 overdrives, delay e reverb",
+        "Gravador de padrões (1–16 compassos), acordes, escalas e arpejador"
+      ],
+      "controls": "Teclas com dinâmica real + suporte a pedal de sustain. Experimente também no simulador web antes se quiser.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://leonardomirabal.github.io/frodhes/"
+        },
+        {
+          "label": "Guia SMK-37",
+          "url": "https://github.com/leonardoMirabal/frodhes/blob/main/docs/SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_470",
+      "bytes": 651389,
+      "sha256": "f620a078ba81396347de39762763a91106fbf91f56ca28516f4d249a3dd76441",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "b3organ",
+      "file": "firmwares/b3organ-0.7.3-smk37.fwsc",
+      "name": "setBfree B3 Organ",
+      "subtitle": "Órgão Hammond B3 Clássico + Leslie",
+      "category": "acusticos",
+      "badge": "Jazz · Hammond B3",
+      "accent": "#fb923c",
+      "version": "0.7.3",
+      "author": "R-Jeb (setBfree)",
+      "license": "GPL-3.0",
+      "portHint": "b3|organ|setbfree",
+      "keywords": "orgao hammond b3 leslie drawbar jazz trio blues gospel overdrive",
+      "summary": "Transforma o SMK-37 Pro em um órgão Hammond B3 com caixa Leslie giratória! Os 16 pads funcionam como drawbars em tempo real, a roda de modulação controla a velocidade do Leslie e há 110 timbres prontos.",
+      "highlights": [
+        "110 programas clássicos de órgão + 16 slots para salvar seus timbres (SEQ REC)",
+        "Pads puxam e empurram os drawbars com LEDs proporcionais à intensidade",
+        "Mod Wheel / botão BT controla o Leslie (Lento / Parado / Rápido); FX liga overdrive"
+      ],
+      "controls": "Pads fila de cima = recolhe drawbar; fila de baixo = puxa drawbar. < / > troca presets. K7 = Swell (expressão), K8 = Volume. Mod Wheel ou BT = Leslie.",
+      "links": [
+        {
+          "label": "Manual SMK-37",
+          "url": "https://github.com/R-Jeb/setBfree-fm1/blob/main/README_SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_953",
+      "bytes": 651338,
+      "sha256": "5123771e13713b6802c5dd79f8b52744730a179db2d8ca75b2e757a89be5ac6f",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "orgigs",
+      "file": "firmwares/orgigs-1.5-smk37-pro.fwsc",
+      "name": "OrGigs",
+      "subtitle": "16 Órgãos Históricos (Tubos, Tonewheel & Combo)",
+      "category": "acusticos",
+      "badge": "Órgãos · 84 Geradores",
+      "accent": "#f97316",
+      "version": "1.5",
+      "author": "Bobo (orgelbobo)",
+      "license": "GPL-3.0",
+      "keywords": "orgao tubos igreja catedral combo vox farfisa tonewheel jazz classico polifonia",
+      "summary": "16 modelos de órgãos — de tonewheels e órgãos combo vintage a 4 órgãos de tubos históricos e palhetas livres — com 84 geradores independentes rodando juntos (zero corte de notas mesmo em acordes gigantes!).",
+      "highlights": [
+        "Polifonia total sem roubo de vozes (84 geradores livres ao mesmo tempo)",
+        "9 drawbars para dois manuais + 4 para pedaleira, percussão, rotary, drive, delay e reverb",
+        "16 configurações de performance completas prontas para tocar"
+      ],
+      "controls": "Suporta dois manuais, pedaleira, Leslie/rotary e 16 setups salváveis.",
+      "links": [
+        {
+          "label": "Manual & Repo",
+          "url": "https://github.com/orgelbobo/orgigs"
+        }
+      ],
+      "product": "SMK-37 Pro_674150",
+      "bytes": 651327,
+      "sha256": "95dbf1b4c8a50d64d8ec7bc9b78df4b7c09c56b9e60c3a1adc54aa9da8d3cc8e",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "fmel",
+      "file": "firmwares/fmel-0.1-beta.fwsc",
+      "name": "FMEL-1 (Mellotron)",
+      "subtitle": "Mellotron M400 de Fita Vintage",
+      "category": "acusticos",
+      "badge": "Fita Vintage · Flautas & Cordas",
+      "accent": "#eab308",
+      "version": "0.1-beta",
+      "author": "Antonio Altea (port SMK-37: genkigenki)",
+      "license": "GPL-3.0",
+      "keywords": "mellotron fita tape flauta cordas strings coral choir lo-fi vintage acustico",
+      "summary": "Um Mellotron M400 clássico direto no SMK-37 Pro com amostras reais de fitas M400S (flautas, cordas, corais e timbres nostálgicos), oscilação orgânica de fita (wow & flutter) e segunda camada sonora.",
+      "highlights": [
+        "Amostras reais de fitas do Mellotron M400 (flautas, cordas, corais e metais vintage)",
+        "Efeitos de fita lo-fi com wow & flutter autênticos",
+        "Suporta um segundo som na outra pista para camadas ricas"
+      ],
+      "controls": "Use os knobs para dosar o caráter de fita, wow/flutter, mistura de camadas e efeitos.",
+      "links": [
+        {
+          "label": "Site FMEL-1",
+          "url": "https://antonioaltea.github.io/fmel-1/"
+        }
+      ],
+      "product": "SMK-37 Pro_451",
+      "bytes": 651266,
+      "sha256": "4fb10421f223bb71000e461f1262e5b4b1dc5e61c9e9fb475c3c990b07b11660",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "noterush37",
+      "file": "firmwares/noterush37-0.1.0.fwsc",
+      "name": "NOTE RUSH 37",
+      "subtitle": "Jogo de Leitura na Pauta & Ouvido (em Português!)",
+      "category": "estudo",
+      "badge": "Estudo PT-BR · Pauta & Ouvido",
+      "accent": "#10b981",
+      "version": "0.1.0",
+      "author": "ueinegoms (Brasil)",
+      "license": "GPL-3.0",
+      "portHint": "noterush",
+      "keywords": "estudo leitura partitura pauta solfejo ouvido percepcao musical jogo portugues brasileiro treino notas",
+      "summary": "Criado por um dev brasileiro com telas 100% em Português! Um jogo viciante para treinar leitura na partitura e percepção auditiva: o teclado mostra o nome, a nota na pauta ou toca de ouvido e você responde nas teclas com combos de raios nos pads!",
+      "highlights": [
+        "4 fases progressivas: MEMORIZE → NOME → PAUTA (clave na tela) → OUVIDO (percepção)",
+        "Combos iluminam os 16 pads com raios e salvam seu Top 5 estilo fliperama no teclado",
+        "9 timbres do motor Vector37 sempre ativos enquanto você treina (tempo ajustável ou sem limite)"
+      ],
+      "controls": "SEQ PLAY inicia o jogo / volta ao menu. < / > escolhe o modo (TODAS, NOME, PAUTA, OUVIDO). Nos desafios de OUVIDO, apertar qualquer pad repete a nota.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://ueinegoms.github.io/noterush37/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ueinegoms/noterush37"
+        }
+      ],
+      "product": "SMK-37 Pro_700",
+      "bytes": 651206,
+      "sha256": "f7bb2cc2d00e49f94d7760037caaa67fc7828eb585c8724f656a92d17f5cdca9",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "choralroot",
+      "file": "firmwares/choralroot-0.46-smk37.fwsc",
+      "name": "ChoralRoot",
+      "subtitle": "Instrumento de Acordes & Voicings (estilo Orchid)",
+      "category": "estudo",
+      "badge": "Acordes Jazz · Bluetooth MIDI",
+      "accent": "#2dd4bf",
+      "version": "0.46",
+      "author": "Quixotic7",
+      "license": "GPL-3.0",
+      "portHint": "choral",
+      "keywords": "acordes chord voicings jazz orchid baixo looper bluetooth midi inversoes harmonia estudo",
+      "summary": "Inspirado no Telepathic Orchid: uma mão escolhe a tônica e a outra molda voicings ricos de jazz (maior, menor, 7M, m7, dom7, dim, inversões, aberto/fechado), com linha de baixo automática, looper, Bluetooth MIDI e saída MIDI P2!",
+      "highlights": [
+        "Voicings expressivos com um dedo — excelente para montar harmonias de jazz e estudar improviso",
+        "Inclui Bluetooth MIDI (Options > MIDI > Bluetooth On), saída P2 TRS MIDI e progressões",
+        "Motor dual-core com FM TONE, CZ-1, FM6 e looper sincronizado"
+      ],
+      "controls": "Na primeira inicialização ele formata sua área de presets (leva alguns segundos). Segurar OCTAVE- ao ligar entra em modo atualização/resgate se precisar.",
+      "links": [
+        {
+          "label": "Manual SMK-37",
+          "url": "https://github.com/Quixotic7/ChoralRootFM1/blob/main/SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_920",
+      "bytes": 713492,
+      "sha256": "e3ef7a3416ad8290814470efa124a7d857a8c22811dd01f62434366e4bd0f387",
+      "blocks": 20,
+      "flashHex": "0xa9000"
+    },
+    {
+      "id": "polly",
+      "file": "firmwares/polly-smk37.fwsc",
+      "name": "Polly (Arranjador QY70)",
+      "subtitle": "Banda de Apoio + 128 Sons General MIDI",
+      "category": "estudo",
+      "badge": "Banda de Apoio · Sons GM",
+      "accent": "#34d399",
+      "version": "0.4.1 (SMK-37)",
+      "author": "Charles Vestal (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "polly",
+      "keywords": "banda apoio arranjador qy70 general midi gm trompete metais piano baixo bateria acompanhamento",
+      "summary": "Arranjador de bolso inspirado no Yamaha QY70: toca uma banda de 8 instrumentos (bateria, baixo, acompanhamento) que segue os acordes que você toca! Usa o motor General MIDI Sonivox EAS (inclui trompete, metais, piano, baixo e bateria).",
+      "highlights": [
+        "Excelente para tocar trompete por cima de uma banda automática sem precisar ligar o PC",
+        "128 timbres General MIDI (Sonivox EAS) — incluindo Trompete, Metais, Piano e Contrabaixo",
+        "Progressões de acordes (P1–P16), Intro/Groove A/Groove B/Fill/Ending e metrônomo"
+      ],
+      "controls": "PLAY inicia/para a banda. Em Home, deixe a progressão em 'follow' para a banda acompanhar seus acordes ao vivo. Também aceita notas externas como módulo GM.",
+      "links": [
+        {
+          "label": "Site & Aulas do Polly",
+          "url": "https://charlesvestal.github.io/fm1-polly/"
+        },
+        {
+          "label": "Repo SMK-37",
+          "url": "https://github.com/genkigenki/fm1-polly"
+        }
+      ],
+      "product": "SMK-37 Pro_300",
+      "bytes": 650984,
+      "sha256": "f6dfc44adb215511a396e58703323e08ca041acc563586ccf060dbbe646023fb",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "fomni",
+      "file": "firmwares/fomni37-0.2.fwsc",
+      "name": "FoMni (Omnichord)",
+      "subtitle": "Harpa de Acordes nos 16 Pads",
+      "category": "estudo",
+      "badge": "Omnichord · Dedilhar nos Pads",
+      "accent": "#4ade80",
+      "version": "0.2",
+      "author": "Charles Vestal (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "fomni",
+      "keywords": "omnichord harpa acordes strum pads acompanhamento leve estudo harmonia",
+      "summary": "Inspirado no clássico Suzuki Omnichord! Você segura os acordes nas teclas e usa os 16 pads RGB como a placa de dedilhar ('strum plate'), disparando arpejos brilhantes de harpa na hora!",
+      "highlights": [
+        "Os 16 pads viram uma placa de harpa super divertida e musical de dedilhar",
+        "Ótimo para experimentar progressões de acordes e compor bases rapidinho",
+        "Inclui ritmos leves de acompanhamento integrados"
+      ],
+      "controls": "Segure o acorde nas teclas e passe os dedos pelos 16 pads para dedilhar as notas do acorde.",
+      "links": [
+        {
+          "label": "Site & Simulador",
+          "url": "https://charlesvestal.github.io/fm1-fomni/"
+        }
+      ],
+      "product": "SMK-37 Pro_800",
+      "bytes": 650795,
+      "sha256": "d7dfe5583b4314eb8aa1b6158553dc6234d8aaf6aaeac4087820086303c0cd76",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "jazzy-trumpet",
+      "file": "firmwares/JAZZY-Trumpet-SMK37-Pro.fwsc",
+      "name": "JAZZY OS · Trompete Bb",
+      "subtitle": "Nossa Edição Personalizada de Estudo",
+      "category": "estudo",
+      "badge": "Personalizado · Acordes & Bb",
+      "accent": "#e879f9",
+      "version": "Custom Bb v1",
+      "author": "Personalizado sobre JAZZY OS / Felucca",
+      "license": "GPL-3.0",
+      "portHint": "rhythmer|jazzy",
+      "keywords": "jazzy trompete bb sib transpositor acordes daw modo estudo groovebox 6 pistas gen custom",
+      "summary": "Nosso firmware customizado! Groovebox de 6 pistas com gerador musical GEN, 31 motores de som e Modo DAW com tela dedicada grande de reconhecimento de acordes + transposição automática em Sib (Bb) para trompete.",
+      "highlights": [
+        "Aperte < + > juntos para abrir a TELA DEDICADA GRANDE de Acorde + Trompete Bb!",
+        "No Modo DAW, silencia o som interno e envia MIDI limpo para o REAPER / sforzando",
+        "Suporta backup das suas músicas/presets (.json) direto aqui no topo do Hub"
+      ],
+      "controls": "Pressione < e > ao mesmo tempo para alternar entre Groovebox e a Tela Dedicada de Estudo/DAW (Acorde grande + Nota/Acorde em Bb).",
+      "links": [],
+      "product": "SMK-37 Pro_9748028",
+      "bytes": 996596,
+      "sha256": "50d710c9720c847e3a26e8bb517ac3dafea1e8cd5d7a7cbf94f9f0308da3f1bb",
+      "blocks": 20,
+      "flashHex": "0xf1000"
+    },
+    {
+      "id": "fm1-dock-digital",
+      "file": "firmwares/fm1-dock-1.0.1-digital-smk37.fwsc",
+      "name": "fm1-dock (Pacote Digital)",
+      "subtitle": "Dock Modular · Piano KEYS + Loja de 30 Synths",
+      "category": "synths",
+      "badge": "Modular · 30 Synths Online",
+      "accent": "#a78bfa",
+      "version": "1.0.1 Digital",
+      "author": "Joakim Eriksson",
+      "license": "GPL-3.0",
+      "portHint": "fm1-dock|dock",
+      "keywords": "fm1-dock modular keys piano ep clavinete fm6 artihive loja 30 synths bluetooth acordes pads",
+      "summary": "O famoso 'dock' modular! Já vem com KEYS (piano acústico/EP/clavinete de 24 vozes por modelagem física), FM6 e ARTIHIVE. Depois de instalado, você pode trocar entre 30 synths e 8 efeitos direto pelo navegador em segundos!",
+      "highlights": [
+        "Inclui KEYS (piano/EP/clavinete), FM6 e ARTIHIVE + 448 KiB livres para módulos",
+        "Pads podem tocar Acordes (tríades na fila de baixo, tétrades com 7ª na fila de cima!)",
+        "Saída MIDI P2 (TRS), USB-MIDI e Bluetooth MIDI"
+      ],
+      "controls": "K1 = Volume. PATCH = Lista de módulos (segure 1,5 s dentro de um synth). SCALE = Carregar módulo. Se adicionar módulos extras no site do fm1-dock, remova-os lá antes de trocar de firmware aqui.",
+      "links": [
+        {
+          "label": "Abrir Loja de 30 Módulos",
+          "url": "https://joakimeriksson.github.io/fm1-dock/#modules"
+        },
+        {
+          "label": "Guia SMK-37",
+          "url": "https://joakimeriksson.github.io/fm1-dock/guide.html#smk37"
+        }
+      ],
+      "product": "SMK-37 Pro_921",
+      "bytes": 467923,
+      "sha256": "fe1c22272f224499438456de80777f6229db00c62def61e07f00c292a24b2d9c",
+      "blocks": 20,
+      "flashHex": "0x70000"
+    },
+    {
+      "id": "obervave",
+      "file": "firmwares/obervave-3.5.5-smk37.fwsc",
+      "name": "OberVave",
+      "subtitle": "Polysynth Analógico Clássico (8 Vozes)",
+      "category": "synths",
+      "badge": "Synth · Brass & Fusion",
+      "accent": "#f43f5e",
+      "version": "3.5.5",
+      "author": "zvenson",
+      "license": "GPL-3.0",
+      "portHint": "obervave",
+      "keywords": "obervave oberheim analogico polifonico brass metais pads jazz fusion 8 vozes synth",
+      "summary": "Inspirado nos lendários sintetizadores polifônicos Oberheim (1979–84): 8 vozes, 4 pistas independentes, filtro ladder 12/24 dB super encorpado, 70 timbres prontos, mixer e efeitos. Excelente para metais sintéticos quentes e jazz fusion.",
+      "highlights": [
+        "70 timbres de fábrica (brass pads, strings, leads, baixos) + 99 slots no total",
+        "4 pistas com sequenciador e arpejador + mixer com chorus, delay, reverb e compressor",
+        "Os 16 pads funcionam como sequenciador de passos; faders controlam filtro e efeitos"
+      ],
+      "controls": "8 vozes polifônicas sem corte de notas, 8 slots de memória completa e suporte a pitch bend suave.",
+      "links": [
+        {
+          "label": "Guia SMK-37",
+          "url": "https://github.com/zvenson/obervave/blob/main/SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_9535",
+      "bytes": 651327,
+      "sha256": "c534f8766b200ddd40e6e99c57b6bdf97adddf7f093e0413d8cc52f312fb1fbc",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "fmini1",
+      "file": "firmwares/fmini-1-smk37-2.6.0.fwsc",
+      "name": "FMini-1 (Minimoog)",
+      "subtitle": "Monosynth Clássico de 3 Osciladores",
+      "category": "synths",
+      "badge": "Moog · 100 Presets",
+      "accent": "#ef4444",
+      "version": "2.6.0",
+      "author": "Guilherme Ruppert (Brasil)",
+      "license": "GPL-3.0",
+      "keywords": "fmini minimoog moog baixo bass lead solo synth analogico ladder 100 presets brasileiro",
+      "summary": "Um clássico sintetizador no espírito do Minimoog (feito por um dev brasileiro!): 3 osciladores, filtro ladder de 24 dB/oitava, 100 timbres de fábrica super musicais para solos e baixos gordos de funk/jazz fusion, arpejador e sequenciador.",
+      "highlights": [
+        "100 presets prontos (baixos funk/jazz, leads expressivos, órgãos e efeitos clássicos)",
+        "Filtro ladder 24 dB super cremoso — lembre que é monofônico (uma nota por vez, feito para solos e baixos!)",
+        "Arpejador e sequenciador integrados"
+      ],
+      "controls": "Ideal para linhas de baixo synth e solos expressivos usando as rodas de Pitch e Modulação.",
+      "links": [
+        {
+          "label": "GitHub FMini-1",
+          "url": "https://github.com/ruppert/fmini-1"
+        }
+      ],
+      "product": "SMK-37 Pro_900",
+      "bytes": 651333,
+      "sha256": "39b4c36c24670a26a78a5df9490019c9d7a7c5a11892cb604c118017704d2d30",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "duell",
+      "file": "firmwares/duell-1.5.1-smk37-pro.fwsc",
+      "name": "DUELL",
+      "subtitle": "Synth Bitimbral Multimorphing (Teclado Dividido)",
+      "category": "synths",
+      "badge": "Bitimbral · Split & Morph",
+      "accent": "#ec4899",
+      "version": "1.5.1",
+      "author": "oscillr",
+      "license": "GPL-3.0",
+      "portHint": "duell",
+      "keywords": "duell bitimbral split dividir teclado morph dois instrumentos 10 motores perform pads",
+      "summary": "Dois sintetizadores completos ao mesmo tempo na tela! Divide as 37 teclas em Parte 1 (mão esquerda) e Parte 2 (mão direita), knobs 1–4 controlam a Parte 1, knobs 5–8 a Parte 2, faders fazem MORPH entre duas versões do som e os 16 pads aplicam efeitos PERFORM.",
+      "highlights": [
+        "Perfeito para tocar baixo na mão esquerda e piano/synth na direita (teclado dividido!)",
+        "10 motores sonoros com morph contínuo entre dois timbres no fader",
+        "Layout sob medida aproveitando todos os 8 knobs, 4 faders e 16 pads do SMK-37 Pro"
+      ],
+      "controls": "K1–K4 editam Parte 1; K5–K8 editam Parte 2; Faders ajustam volume e Morph; 16 pads disparam efeitos ao vivo.",
+      "links": [
+        {
+          "label": "Mapa SMK-37",
+          "url": "https://oscillr.github.io/DUELL/cheatsheet/smk37/"
+        }
+      ],
+      "product": "SMK-37 Pro_901",
+      "bytes": 651226,
+      "sha256": "eb8f4bd35b44a5404eb04a4cf3e30f634a13077bbbbd95120eade42c28362133",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "melodee",
+      "file": "firmwares/melodee-1.4.5.fwsc",
+      "name": "Melodee",
+      "subtitle": "Multi-Motor 4 Pistas (DX7, Prophet, CZ-1, SID)",
+      "category": "synths",
+      "badge": "Multi-Synth · DX7 & CZ-1",
+      "accent": "#8b5cf6",
+      "version": "1.4.5",
+      "author": "keremimo (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "melodee",
+      "keywords": "melodee dx7 dexed fm6 prophet casio cz1 sid multi motor microtonal sem quantize 4 pistas",
+      "summary": "Um dos synths multi-motor mais elogiados da comunidade: reúne DX7 fiel (Dexed/FM6), Casio CZ-1, Prophet, SID e bateria em 4 pistas, com gravação livre sem quantização (para preservar o swing humano!) e escalas microtonais.",
+      "highlights": [
+        "Motores lendários no mesmo lugar: DX7 (ótimo para EPs anos 80!), Prophet, Casio CZ-1 e SID",
+        "Gravação sem quantização forçada — mantém o seu balanço natural",
+        "Faders em bancos para mix, motor, envelope e rack de efeitos"
+      ],
+      "controls": "Pads funcionam como teclas brancas ou grade de passos; faders trocam entre níveis, timbre, envelope e FX.",
+      "links": [
+        {
+          "label": "Guia SMK-37",
+          "url": "https://github.com/keremimo/melodee/blob/nightly/SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_91045",
+      "bytes": 651660,
+      "sha256": "622a8f3d02b12627b489d966a3568f714ed1b3a32d851fd2a7cd03a020188676",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "vector37",
+      "file": "firmwares/vector37-0.3.2.fwsc",
+      "name": "Vector37",
+      "subtitle": "Sintetizador Vetorial de Órbitas (Sol & Lua)",
+      "category": "synths",
+      "badge": "Vetorial · Harmônicos",
+      "accent": "#6366f1",
+      "version": "0.3.2",
+      "author": "genkigenki",
+      "license": "GPL-3.0",
+      "portHint": "vector37",
+      "keywords": "vector37 vetorial orbitas sol lua harmonicos experimental pads texturas",
+      "summary": "Um synth vetorial hipnótico criado especialmente para o SMK-37: 4 cantos com geradores de harmônicos e um 'sol' e uma 'lua' orbitando na telinha para misturar os timbres organicamente enquanto você toca.",
+      "highlights": [
+        "Interface visual única pensada para a tela quadrada e os 8 knobs do SMK-37",
+        "Texturas vivas que evoluem sozinhas conforme as órbitas giram",
+        "Ótimo para camadas cinematográficas, trilhas e sons atmosféricos"
+      ],
+      "controls": "Knobs ajustam os cantos harmônicos e a órbita do sol/lua em tempo real.",
+      "links": [
+        {
+          "label": "GitHub Vector37",
+          "url": "https://github.com/genkigenki/Vector37"
+        }
+      ],
+      "product": "SMK-37 Pro_700",
+      "bytes": 651194,
+      "sha256": "abc116a4dc8b41eeb8be86b1b4761d3aecd3080c67e9caf3122c3615aeae6153",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "skiff",
+      "file": "firmwares/skiff-2.7.2-smk37.fwsc",
+      "name": "Skiff",
+      "subtitle": "Groovebox Completa de 6 Pistas (14 Motores)",
+      "category": "groovebox",
+      "badge": "Groovebox · 6 Pistas Dual-Core",
+      "accent": "#06b6d4",
+      "version": "2.7.2",
+      "author": "illuminus5",
+      "license": "GPL-3.0",
+      "portHint": "skiff",
+      "keywords": "skiff groovebox 6 pistas 14 motores sequenciador 64 passos acordes dual core 16 vozes stereo",
+      "summary": "Uma das grooveboxes mais completas e estáveis já testadas no SMK-37 Pro! 6 pistas (synths + bateria), 14 motores sonoros, sequenciador de 64 passos com acordes e automação por passo (parameter locks), delay estéreo e saída MIDI P2.",
+      "highlights": [
+        "Testada em hardware SMK-37 Pro real · até 16 vozes em modo 2 cores (MENU > SYSTEM > CPU)",
+        "Sequenciador profundo de 64 passos com acordes, ratchets, condições e Modo Música",
+        "16 pads, 4 faders e 2 rodas totalmente integrados ao fluxo de performance"
+      ],
+      "controls": "Veja o mapa completo de botões, pads e faders no guia SMK37.md do projeto.",
+      "links": [
+        {
+          "label": "Guia SMK-37",
+          "url": "https://github.com/illuminus5/skiff/blob/main/SMK37.md"
+        }
+      ],
+      "product": "SMK-37 Pro_727",
+      "bytes": 651975,
+      "sha256": "88b38e2c8606779a390e447913cfed19ba89d0320ea8e661ebb9ab0d316ef78b",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "orbit",
+      "file": "firmwares/orbit-0.7.0.fwsc",
+      "name": "ORBIT",
+      "subtitle": "Groovebox com Visual Inspirado no OP-1",
+      "category": "groovebox",
+      "badge": "Estilo OP-1 · Fita de Eventos",
+      "accent": "#0ea5e9",
+      "version": "0.7.0",
+      "author": "dspaudio (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "orbit",
+      "keywords": "orbit op1 teenage engineering groovebox 4 pistas fita tape mixer visual colorido",
+      "summary": "Groovebox de 4 pistas (3 synths + bateria) com telas coloridas super limpas inspiradas no Teenage Engineering OP-1! Fluxo visual por abas: Synth, Bateria, Fita de Eventos e Mixer.",
+      "highlights": [
+        "Visual minimalista e colorido estilo OP-1, muito gostoso de navegar",
+        "Os 16 pads mostram os passos nas cores de cada pista; faders controlam volume, pan, reverb e delay",
+        "Teclas laterais tocam a bateria diretamente quando está na pista de drum"
+      ],
+      "controls": "Navegue entre Synth, Drum, Event Tape e Mixer; transforme loops rápidos em músicas inteiras.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://dspaudio.github.io/orbit-web-emu/"
+        }
+      ],
+      "product": "SMK-37 Pro_900",
+      "bytes": 651190,
+      "sha256": "e3aab2db84940173dfe045304815ffcb51bd22852ed7c3dce08dec6f0a521363",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "snoop37",
+      "file": "firmwares/snoop37.fwsc",
+      "name": "SNOOP37 (SLOOP)",
+      "subtitle": "Groovebox & Looper de 4 Pistas",
+      "category": "groovebox",
+      "badge": "Groovebox · Looper Ao Vivo",
+      "accent": "#22d3ee",
+      "version": "2.8.5",
+      "author": "isod89 (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "snoop|sloop",
+      "keywords": "snoop37 sloop groovebox looper 4 pistas bateria ao vivo daw mode",
+      "summary": "Port oficial do famoso SLOOP para SMK-37 Pro: uma groovebox de 4 pistas (3 sintetizadores + 1 bateria) focada em improvisar, gravar loops ao vivo, efeitos punch-in e Modo DAW.",
+      "highlights": [
+        "3 pistas de synth + bateria eletrônica rodando direto no chip do teclado",
+        "Faders em bancos (volume, filtro, reverb, delay) e Modo DAW para controlar o PC",
+        "Controle de brilho dos pads (25% a 100%) e proteção contra travamentos"
+      ],
+      "controls": "Pads nas cores das pistas para gravar loops e trocar sons rapidamente.",
+      "links": [
+        {
+          "label": "Repo Snoop37",
+          "url": "https://github.com/genkigenki/sloop-fm1"
+        }
+      ],
+      "product": "SMK-37 Pro_900",
+      "bytes": 651233,
+      "sha256": "f88556a77d5998180b7e88a72f08fff7c835fdc5731ff43fd4283a55b54fffc8",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "x0x",
+      "file": "firmwares/x0x37-0.2.fwsc",
+      "name": "X0X (909 + 808 + 303)",
+      "subtitle": "Máquina Clássica de Bateria & Acid",
+      "category": "groovebox",
+      "badge": "Ritmos · 909 / 808 / 303",
+      "accent": "#fb7185",
+      "version": "0.2",
+      "author": "Charles Vestal (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "x0x",
+      "keywords": "x0x 909 808 303 bateria eletronica drum machine acid breakbeat groove ritmos",
+      "summary": "Uma caixa de ritmos lendária no teclado: TR-909, TR-808, duas TB-303 com gerador automático de linhas de baixo e tocador de breakbeats rodando todos ao mesmo tempo, com reverb, tape delay e compressor!",
+      "highlights": [
+        "909 + 808 + duas 303 + breakbeats simultâneos no seu SMK-37 Pro",
+        "Gerador automático de linhas (TB-3PO) para criar grooves em 1 clique",
+        "Reverb compartilhado, delay de fita e compressor master"
+      ],
+      "controls": "Monte batidas clássicas e linhas de baixo instantâneas para jam sessions.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://charlesvestal.github.io/fm1-x0x/emu/"
+        }
+      ],
+      "product": "SMK-37 Pro_900",
+      "bytes": 650816,
+      "sha256": "983402ce49bac7dab2b36b30eddf9e5a1ae7a36e63dd35717bd6479a63dcd26d",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "synthesthetic",
+      "file": "firmwares/synthesthetic-0.3-smk37.fwsc",
+      "name": "Synthesthetic",
+      "subtitle": "Groovebox + Sintetizador de Vídeo USB (Webcam!)",
+      "category": "groovebox",
+      "badge": "Áudio + Vídeo · 30 Visualizadores",
+      "accent": "#c084fc",
+      "version": "0.3-beta",
+      "author": "Michael J. Smalley",
+      "license": "GPL-3.0",
+      "portHint": "synthesthetic",
+      "keywords": "synthesthetic video webcam obs zoom visualizador psicodelico groovebox sloop 30 visualizers",
+      "summary": "Inacreditável: além de ser uma groovebox SLOOP completa de 4 pistas, o SMK-37 Pro aparece no Windows como uma WEBCAM USB (sem instalar nada!) enviando 30 visualizadores ao vivo que reagem à sua música no OBS, Zoom ou app Câmera!",
+      "highlights": [
+        "Plugue no PC, abra o OBS ou Câmera do Windows e selecione o teclado como câmera!",
+        "30 visualizadores reagindo em tempo real às notas e batidas",
+        "Baseado no SLOOP 2.8.3 com todas as 4 pistas e editor web"
+      ],
+      "controls": "Feche programas de vídeo antes de trocar de firmware novamente pelo Hub.",
+      "links": [
+        {
+          "label": "Manual & Demo",
+          "url": "https://github.com/michaeljsmalley/synthesthetic"
+        }
+      ],
+      "product": "SMK-37 Pro_953",
+      "bytes": 651196,
+      "sha256": "7c0c09e3c1a7618127b4c74d78dd1267a8bdda4119718627f1f8fe984699b2d2",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "frasil",
+      "file": "firmwares/frasil-smk37-pro-3.4.1.fwsc",
+      "name": "FRASIL",
+      "subtitle": "Drones, Acordes Sustentados & Shimmer/Freeze",
+      "category": "ambiente",
+      "badge": "Drone · Shimmer & Freeze",
+      "accent": "#60a5fa",
+      "version": "3.4.1",
+      "author": "styvesgoupil",
+      "license": "MPL-2.0",
+      "portHint": "frasil",
+      "keywords": "frasil drone ambiente shimmer freeze reverb cama harmonica improviso trompete pad etereo",
+      "summary": "Toque uma tecla ou acorde para travar ('latch') um drone etéreo com reverb gigante, shimmer e freeze! Perfeito para deixar uma cama harmônica suspensa tocando enquanto você improvisa no trompete por cima.",
+      "highlights": [
+        "3 camadas por voz: sinos FM cristalinos (GLINT) nos agudos, BASS nos graves e LEAD",
+        "Botão Freeze congela o reverb em um tapete sonoro infinito na tonalidade escolhida",
+        "Ideal para estudo de escalas, modos gregos e improvisação livre no trompete"
+      ],
+      "controls": "Toque uma nota ou acorde na sua escala para travar o drone e ajuste o Shimmer e Freeze nos knobs.",
+      "links": [
+        {
+          "label": "Guia SMK-37",
+          "url": "https://frasilsynth.com/guide/smk37/?device=smk37"
+        }
+      ],
+      "product": "SMK-37 Pro_4030401",
+      "bytes": 658370,
+      "sha256": "e0ac779948d94c4b37010dbac29773e8620c90794341fb54ac1740454e39d919",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "amb",
+      "file": "firmwares/amb-1.1.fwsc",
+      "name": "AMB-1",
+      "subtitle": "Ambiente Generativo estilo Brian Eno",
+      "category": "ambiente",
+      "badge": "Generativo · Music for Airports",
+      "accent": "#38bdf8",
+      "version": "1.1",
+      "author": "Charles Vestal (port: genkigenki)",
+      "license": "MPL-2.0",
+      "portHint": "amb-?1",
+      "keywords": "amb ambient brian eno music for airports generativo sinos relaxante estudo foco",
+      "summary": "Inspirado em 'Music for Airports' de Brian Eno: você liga o teclado e loops de fita de tamanhos diferentes começam a flutuar suavemente sem nunca se repetir. As 37 teclas escolhem a escala e os 16 pads tocam sinos!",
+      "highlights": [
+        "Toca sozinho assim que liga — ótimo som de fundo relaxante para estudar ou descansar",
+        "As 37 teclas definem a escala harmônica e os 16 pads disparam sinos delicados",
+        "Faders controlam níveis, espaço e densidade da paisagem sonora"
+      ],
+      "controls": "Use as teclas para mudar o clima/escala e os faders para dosar o espaço e os sinos.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://charlesvestal.github.io/fm1-amb/emu/"
+        }
+      ],
+      "product": "SMK-37 Pro_700",
+      "bytes": 650795,
+      "sha256": "756f7a49dcb4972d44cb08d4a9f82b10a61c9bb787c5fcd347533fc145081196",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "zen",
+      "file": "firmwares/zen-1.0.2.fwsc",
+      "name": "ZEN-1",
+      "subtitle": "Jardim Zen Audiovisual (FM 6 Operadores)",
+      "category": "ambiente",
+      "badge": "Audiovisual · Jardim Zen",
+      "accent": "#818cf8",
+      "version": "1.0.2",
+      "author": "aceyprime (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "zen-?1",
+      "keywords": "zen jardim cerejeira carpas vagalumes relaxante ambiente fm generativo audiovisual",
+      "summary": "Uma janela viva na telinha do teclado: pétalas de cerejeira no rio, carpas num lago ou vaga-lumes sob a lua — e cada movimento na tela gera notas suaves em FM de 6 operadores! Você pode relaxar ouvindo ou tocar junto nas teclas.",
+      "highlights": [
+        "3 cenários animados que compõem música ambiente em tempo real",
+        "As teclas tocam junto em harmonia com a cena escolhida",
+        "Visual lindo na tela colorida do SMK-37 Pro"
+      ],
+      "controls": "Escolha a cena e o humor nos knobs e toque livremente junto com a paisagem.",
+      "links": [
+        {
+          "label": "Testar no navegador",
+          "url": "https://aceyprime.github.io/zen-1/emu/"
+        }
+      ],
+      "product": "SMK-37 Pro_460102",
+      "bytes": 650795,
+      "sha256": "5d950e4537403adc9ac8d053fd67eca4b0fa1770f52660df8575dc361e292f11",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "dub",
+      "file": "firmwares/dub-1.0.0.fwsc",
+      "name": "DUB-1",
+      "subtitle": "Máquina Generativa de Dub Techno",
+      "category": "ambiente",
+      "badge": "Dub · Tape Echo & Sub Bass",
+      "accent": "#14b8a6",
+      "version": "1.0.0",
+      "author": "sbegueria (port: genkigenki)",
+      "license": "GPL-3.0",
+      "portHint": "dub-?1",
+      "keywords": "dub techno tape echo delay sub bass groove hipnotico generativo",
+      "summary": "Uma máquina hipnótica de Dub Techno que já sai tocando: acordes com filtro passa-baixa mergulhados em eco de fita (tape echo), sub-grave profundo e bumbo com ducking. Você conduz a vibe ao vivo pelos pads e faders!",
+      "highlights": [
+        "Acordes dub com tape echo + sub-bass em 5 grooves + efeitos de vinil",
+        "Os 16 pads funcionam como grade de efeitos, escala e passos",
+        "Excelente base rítmica hipnótica para improvisar frases com delay"
+      ],
+      "controls": "Use os pads para efeitos Perform e escolha de escala; knobs controlam filtro e eco de fita.",
+      "links": [
+        {
+          "label": "Site DUB-1",
+          "url": "https://sbegueria.github.io/fm1-dub/"
+        }
+      ],
+      "product": "SMK-37 Pro_800",
+      "bytes": 650803,
+      "sha256": "c185e35c52de1222e98fe25190fc0ea96f9006130d32a7df3dba37a1afae745f",
+      "blocks": 20,
+      "flashHex": "0x9d000"
+    },
+    {
+      "id": "stock-v016",
+      "file": "firmwares/SMK-37_Pro_016.fwsc",
+      "remoteUrl": "https://raw.githubusercontent.com/jonathaslacerda/smk-37-pro-docs/main/firmware/smk37pro/SMK-37_Pro_016.fwsc",
+      "name": "M-VAVE Original v016",
+      "subtitle": "Sistema de Fábrica Oficial",
+      "category": "fabrica",
+      "badge": "Fábrica · Áudio PC Limpo",
+      "accent": "#38bdf8",
+      "version": "016",
+      "author": "M-VAVE",
+      "license": "Proprietário / M-VAVE",
+      "portHint": "smk-37 pro",
+      "keywords": "original fabrica stock mvave v016 audio pc limpo sem chiado bluetooth midi reaper sforzando restaurar",
+      "summary": "Volta o teclado ao estado original de fábrica. Ideal quando quiser usar o áudio USB vindo do PC (REAPER / sforzando) 100% limpo e sem chiado, além do banco GM original e Bluetooth MIDI.",
+      "highlights": [
+        "Áudio USB do PC limpo (sem chiado nos fones ligados no teclado)",
+        "Controlador MIDI padrão + Bluetooth MIDI de fábrica",
+        "Retorno garantido a qualquer momento a partir de qualquer um dos 25 outros firmwares"
+      ],
+      "controls": "Controles originais do manual M-VAVE SMK-37 Pro. Dica: se for instalar o fm1-dock depois e quiser Bluetooth MIDI, dê 1 inicialização rápida neste firmware original antes.",
+      "links": [
+        {
+          "label": "Docs SMK-37 Pro",
+          "url": "https://github.com/jonathaslacerda/smk-37-pro-docs"
+        }
+      ],
+      "product": "SMK-37 Pro_016",
+      "bytes": 705252,
+      "sha256": "2d98ce72530e71d617384963423820536f094501299e2cfec0a8d3c3fb6bcfb0",
+      "blocks": 36,
+      "flashHex": "0x9d000"
+    }
+  ]
+}

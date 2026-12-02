@@ -1,0 +1,53 @@
+============================================================
+  HUB PESSOAL v2.0 — M-VAVE SMK-37 Pro (26 FIRMWARES!)
+============================================================
+
+COMO USAR NO WINDOWS (100% OFFLINE):
+1. Extraia TODA esta pasta ZIP para um local facil (ex: Documentos\SMK37-Hub).
+2. Feche o REAPER ou qualquer outro programa que use MIDI.
+3. Conecte o M-VAVE SMK-37 Pro com o cabo USB de dados e ligue o teclado.
+4. De dois cliques em "abrir_hub.bat".
+   - Vai abrir uma janela preta (deixe aberta enquanto usa o Hub).
+   - O Chrome ou Edge abrira automaticamente em http://127.0.0.1:8765/index.html
+5. Clique em "Detectar Teclado Agora", permita Web MIDI/SysEx e escolha qualquer
+   um dos 26 firmwares verificados! (Cada troca leva ~35 segundos.)
+
+REPERTORIO COMPLETO (26 FIRMWARES VERIFICADOS PARA SMK-37 Pro):
+
+[PIANOS, ORGAOS & ACUSTICOS]
+- Erik37 v1.3            : Piano de Cauda Acustico (Salamander Grand) + 4 salas (incl. JAZZ) + pad
+- FRODHES v0.9.16        : 5 Pianos Eletricos (Rhodes/Wurlitzer) + Vibrafone + Marimba fisicos
+- setBfree B3 Organ v0.7 : Hammond B3 classico com 110 timbres, drawbars nos pads e Leslie
+- OrGigs v1.5            : 16 orgaos historicos (tubos, combo, tonewheel), 84 geradores livres
+- FMEL-1 v0.1-beta       : Mellotron M400 de fita real (flautas, cordas, corais vintage)
+
+[ACORDES, BANDA & ESTUDO]
+- NOTE RUSH 37 v0.1.0    : Jogo de leitura na pauta & percepcao de ouvido em PORTUGUES DO BRASIL!
+- ChoralRoot v0.46       : Instrumento de acordes/voicings estilo Orchid + baixo + Bluetooth MIDI
+- Polly v0.4.1           : Arranjador QY70 (banda de apoio 8 pistas) + 128 sons GM (incl. Trompete!)
+- FoMni v0.2             : Harpa de acordes estilo Omnichord (dedilhe nos 16 pads!)
+- JAZZY OS Trompete Bb   : Nosso custom com tela grande (< + >) de Acordes + Transpositor Sib (Bb)
+
+[SYNTHS CLASSICOS & MODULAR]
+- fm1-dock Digital v1.0.1: Dock modular com piano KEYS + loja online de 30 synths & 8 efeitos
+- OberVave v3.5.5        : Polysynth analogico 8 vozes estilo Oberheim (brass pads & jazz fusion)
+- FMini-1 v2.6.0         : Minimoog classico (dev brasileiro!) com 100 presets de fabrica
+- DUELL v1.5.1           : Synth bitimbral com teclado dividido (split) + morph no fader
+- Melodee v1.4.5         : Multi-motor 4 pistas (DX7/Dexed, Prophet, Casio CZ-1, SID, sem quantize)
+- Vector37 v0.3.2        : Synth vetorial de orbitas (sol e lua) com harmonicos evolutivos
+
+[GROOVEBOXES, RITMOS & VIDEO]
+- Skiff v2.7.2           : Groovebox completa 6 pistas, 14 motores, sequenciador 64 passos dual-core
+- ORBIT v0.7.0           : Groovebox 4 pistas com visual inspirado no Teenage Engineering OP-1
+- SNOOP37 v2.8.5         : Groovebox & Looper SLOOP de 4 pistas + Modo DAW
+- X0X v0.2               : TR-909 + TR-808 + duas TB-303 + breakbeat player simultaneos
+- Synthesthetic v0.3     : Groovebox + Webcam USB com 30 visualizadores reagindo a musica (OBS/Zoom!)
+
+[AMBIENTE & DRONES]
+- FRASIL v3.4.1          : Drones sustentados com Shimmer e Freeze (camas pra improvisar trompete!)
+- AMB-1 v1.1             : Ambiente generativo estilo Brian Eno (Music for Airports) + sinos nos pads
+- ZEN-1 v1.0.2           : Jardim Zen audiovisual (cerejeira, carpas, vagalumes em FM 6 op)
+- DUB-1 v1.0.0           : Maquina generativa de Dub Techno com tape echo e sub-bass
+
+[FABRICA / AUDIO PC]
+- M-VAVE Original v016   : Retorno de fabrica · Audio USB do PC 100% limpo + Bluetooth MIDI

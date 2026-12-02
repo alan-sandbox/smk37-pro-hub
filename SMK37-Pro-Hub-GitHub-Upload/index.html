@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hub Pessoal v2 · M-VAVE SMK-37 Pro (26 Firmwares)</title>
+  <style>
+    :root {
+      --bg: #0c0f14;
+      --surface: #141923;
+      --surface-2: #1b2230;
+      --border: #273145;
+      --text: #edf2f7;
+      --muted: #94a3b8;
+      --amber: #f59e0b;
+      --ok: #22c55e;
+      --warn: #facc15;
+      --err: #f87171;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #182032 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px 20px 56px;
+    }
+    /* Header */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      color: #0b0e14;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill-link {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .pill-link:hover {
+      border-color: var(--amber);
+      background: #232d40;
+    }
+
+    /* Device Status Banner */
+    .status-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .status-banner[data-state="connected"] {
+      border-color: rgba(34, 197, 94, 0.55);
+      background: linear-gradient(90deg, rgba(34, 197, 94, 0.08), var(--surface) 55%);
+    }
+    .status-banner[data-state="ota"] {
+      border-color: rgba(250, 204, 21, 0.65);
+      background: linear-gradient(90deg, rgba(250, 204, 21, 0.1), var(--surface) 55%);
+    }
+    .status-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1 1 320px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .dot-idle { background: #64748b; }
+    .dot-ok { background: var(--ok); box-shadow: 0 0 12px rgba(34, 197, 94, 0.7); }
+    .dot-warn { background: var(--warn); box-shadow: 0 0 12px rgba(250, 204, 21, 0.7); }
+    .status-title { font-weight: 700; font-size: 1rem; }
+    .status-detail { color: var(--muted); font-size: 0.84rem; margin-top: 2px; }
+    .status-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    /* Buttons */
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 9px 15px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: transform 0.08s, filter 0.15s, opacity 0.15s;
+    }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0c0f14;
+    }
+    .btn-primary:hover:not(:disabled) { filter: brightness(1.08); }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover:not(:disabled) { border-color: #64748b; }
+    .btn-install {
+      background: var(--accent, #f59e0b);
+      color: #0b0e14;
+      font-weight: 700;
+      padding: 9px 16px;
+    }
+    .btn-install:hover:not(:disabled) { filter: brightness(1.1); }
+
+    /* Progress Panel */
+    .progress-panel {
+      background: #111827;
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .hidden { display: none !important; }
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .progress-title { font-weight: 700; font-size: 0.96rem; }
+    .progress-pct { font-family: ui-monospace, monospace; font-weight: 700; color: var(--amber); }
+    .progress-track {
+      height: 10px;
+      border-radius: 999px;
+      background: #1f2937;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #f59e0b, #22c55e);
+      transition: width 0.2s ease;
+    }
+    .progress-sub { margin-top: 7px; font-size: 0.83rem; color: var(--muted); }
+
+    /* Search & Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .search-input {
+      flex: 1 1 320px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--amber); }
+    .search-input::placeholder { color: #64748b; }
+    .result-count {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn:hover { border-color: #475569; color: var(--text); }
+    .filter-btn.active {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fbbf24;
+      border-color: rgba(245, 158, 11, 0.65);
+    }
+
+    /* Firmware Grid */
+    .fw-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    .fw-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent, var(--amber));
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s;
+    }
+    .fw-card:hover { border-color: #3b4a66; }
+    .fw-card.is-installed {
+      box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.45), 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .fw-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .fw-top-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .fav-btn {
+      background: transparent;
+      border: none;
+      color: #64748b;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .fav-btn:hover { color: #fbbf24; }
+    .fav-btn.is-fav { color: #fbbf24; }
+    .fw-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent, var(--amber));
+      background: rgba(255, 255, 255, 0.04);
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .fw-ver {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-family: ui-monospace, monospace;
+    }
+    .installed-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #4ade80;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .fw-name { margin: 2px 0 0; font-size: 1.12rem; letter-spacing: -0.01em; }
+    .fw-sub { margin: 0; color: var(--muted); font-size: 0.85rem; font-weight: 500; }
+    .fw-desc { margin: 4px 0 0; font-size: 0.87rem; color: #cbd5e1; }
+    .fw-highlights {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    .fw-highlights li { margin-bottom: 3px; }
+    .fw-details {
+      margin-top: 4px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.81rem;
+    }
+    .fw-details summary { cursor: pointer; color: var(--muted); font-weight: 600; user-select: none; }
+    .fw-controls { margin: 7px 0 6px; color: #cbd5e1; }
+    .fw-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.76rem;
+    }
+    .fw-tech code {
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    .fw-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .fw-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .ext-link { color: #93c5fd; text-decoration: none; font-size: 0.8rem; font-weight: 500; }
+    .ext-link:hover { text-decoration: underline; }
+
+    /* Bottom Two-Column Section */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .panel h2 { margin: 0 0 8px; font-size: 1rem; }
+    .drop-zone {
+      border: 2px dashed #3b4a66;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.02);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .drop-zone:hover, .drop-zone.drag-over {
+      border-color: var(--amber);
+      background: rgba(245, 158, 11, 0.07);
+    }
+    .drop-zone p { margin: 4px 0; font-size: 0.87rem; color: var(--muted); }
+    .custom-info { margin-top: 10px; font-size: 0.83rem; color: var(--muted); }
+    .custom-info.ok { color: #86efac; }
+    .custom-info.err { color: var(--err); }
+    .tips-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+    .tips-list li { margin-bottom: 6px; }
+    .tips-list strong { color: var(--text); }
+
+    /* Log Console */
+    .log-panel {
+      background: #0a0d12;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .log-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .log-head span {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .log-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      max-height: 190px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .log-line { color: #cbd5e1; word-break: break-word; }
+    .log-ok { color: #4ade80; }
+    .log-err { color: #fca5a5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo-badge">37</div>
+        <div>
+          <h1>Hub Pessoal v2 · M-VAVE SMK-37 Pro</h1>
+          <p>26 instrumentos &amp; sistemas prontos · Troca em ~35 segundos direto pelo Chrome/Edge · Proteção exclusiva SMK-37 Pro</p>
+        </div>
+      </div>
+      <div class="hero-links">
+        <a class="pill-link" href="https://joakimeriksson.github.io/fm1-dock/#modules" target="_blank" rel="noopener noreferrer">Loja de 30 Synths (fm1-dock) ↗</a>
+        <a class="pill-link" href="https://genkigenki.github.io/smk37/" target="_blank" rel="noopener noreferrer">Portal SMK-37 ↗</a>
+        <a class="pill-link" href="https://thefirmwarehub.com/" target="_blank" rel="noopener noreferrer">The Firmware Hub ↗</a>
+      </div>
+    </header>
+
+    <section id="deviceStatus" class="status-banner" data-state="idle">
+      <div class="status-left">
+        <span id="statusDot" class="dot dot-idle"></span>
+        <div>
+          <div id="statusTitle" class="status-title">Teclado ainda não detectado</div>
+          <div id="statusDetail" class="status-detail">Conecte o SMK-37 Pro por USB, feche o REAPER e clique em Detectar Teclado.</div>
+        </div>
+      </div>
+      <div class="status-actions">
+        <button id="btnBackupJazzy" class="btn btn-secondary js-lock hidden">Salvar Backup do JAZZY (.json)</button>
+        <button id="btnDetect" class="btn btn-primary js-lock">Detectar Teclado Agora</button>
+      </div>
+    </section>
+
+    <section id="progressPanel" class="progress-panel hidden">
+      <div class="progress-head">
+        <span id="progressTitle" class="progress-title">Preparando...</span>
+        <span id="progressPct" class="progress-pct">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <div id="progressSub" class="progress-sub">Mantenha o cabo USB conectado e esta aba aberta.</div>
+    </section>
+
+    <section class="toolbar" aria-label="Busca e filtros">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="Buscar instrumento ou som (ex: piano, rhodes, orgao, trompete, pauta, acordes, moog, webcam)..." />
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <nav id="filterBar" class="filter-bar" aria-label="Categorias"></nav>
+    </section>
+
+    <main id="firmwareGrid" class="fw-grid"></main>
+
+    <section class="bottom-grid">
+      <div class="panel">
+        <h2>Instalar outro arquivo .fwsc do seu PC</h2>
+        <div id="dropZone" class="drop-zone">
+          <strong>Clique ou arraste um arquivo <code>.fwsc</code> aqui</strong>
+          <p>O Hub verifica automaticamente os CRCs, blocos (20 ou 36) e bloqueia arquivos de FM-1 ou SMK-37 Elite.</p>
+          <input id="customFileInput" type="file" accept=".fwsc" hidden />
+        </div>
+        <div id="customFileInfo" class="custom-info">Nenhum arquivo externo selecionado.</div>
+        <div style="margin-top: 12px;">
+          <button id="btnInstallCustom" class="btn btn-primary js-lock" disabled>Instalar Arquivo Selecionado</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Dicas Rápidas &amp; Segurança</h2>
+        <ul class="tips-list">
+          <li><strong>Feche o REAPER antes de trocar:</strong> no Windows, só um programa pode usar a porta MIDI por vez.</li>
+          <li><strong>Use a estrela ★:</strong> clique na estrelinha nos cards que você mais gostar para montar sua lista rápida em <em>★ Favoritos</em>.</li>
+          <li><strong>Proteção anti-brick:</strong> todos os 26 firmwares são exclusivos para <code>SMK-37 Pro</code>, verificados com SHA-256, CRC-16 e <code>ota-SMK-37 Pro_016</code> embutido.</li>
+          <li><strong>Se o cabo desconectar no meio:</strong> o teclado fica protegido em modo atualização (<code>ota-SMK-37 Pro</code>). Reconecte o USB e clique em <em>Instalar</em> novamente.</li>
+          <li><strong>Dica do fm1-dock:</strong> se instalar módulos extras pelo site do fm1-dock e depois quiser trocar para outro firmware aqui, remova os módulos extras lá primeiro.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="log-panel">
+      <div class="log-head">
+        <span>Registro de Atividade</span>
+        <button id="btnClearLog" class="btn btn-secondary" style="padding: 4px 10px; font-size: 0.76rem;">Limpar</button>
+      </div>
+      <div id="logBox" class="log-box"></div>
+    </section>
+  </div>
+
+  <script type="module" src="./js/hub-app.mjs"></script>
+</body>
+</html>
